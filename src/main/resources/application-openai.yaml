@@ -1,0 +1,8 @@
+spring:
+  ai:
+    # AI provider configuration
+    openai:
+      api-key: ${OPENAI_API_KEY}
+      chat:
+        model: gpt-6-sol
+        reasoning-effort: none

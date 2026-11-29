@@ -1,0 +1,7 @@
+spring:
+  ai:
+    # AI provider configuration
+    openai:
+      chat.model: gpt-6-sol
+      base-url: ${AZURE_OPENAI_BASEURL}
+      api-key: ${AZURE_OPENAI_API_KEY}
